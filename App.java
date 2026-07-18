@@ -11,6 +11,6 @@ public class App {
     System.out.println("Enter Second Number: ");
     int b = sc.nextInt();
     
-    System.out.println(a + " " + b);
+    System.out.println(a + " " + b + " This is the numbers :)");
     }
 }
